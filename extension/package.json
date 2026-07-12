@@ -1,0 +1,38 @@
+{
+  "name": "ai-referral-extension",
+  "displayName": "AI Referral Navigator",
+  "version": "0.1.0",
+  "description": "LinkedIn referral assistant sidebar",
+  "scripts": {
+    "dev": "plasmo dev",
+    "build": "plasmo build"
+  },
+  "dependencies": {
+    "plasmo": "0.89.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@supabase/supabase-js": "^2.49.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2"
+  },
+  "manifest": {
+    "permissions": [
+      "activeTab",
+      "storage",
+      "tabs",
+      "sidePanel"
+    ],
+    "host_permissions": [
+      "https://www.linkedin.com/*",
+      "https://linkedin.com/*",
+      "http://localhost:3000/*"
+    ],
+    "side_panel": {
+      "default_path": "sidepanel.html"
+    }
+  }
+}
