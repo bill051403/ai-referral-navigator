@@ -1,5 +1,7 @@
 # AI Referral Navigator
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 AI-powered LinkedIn referral assistant. Chrome extension sidebar + Web dashboard.
 
 Find the best referral targets, generate personalized outreach, and manage your networking pipeline.
@@ -29,7 +31,8 @@ Find the best referral targets, generate personalized outreach, and manage your 
 ### 1. Clone and install
 
 ```bash
-cd "AI networking"
+git clone https://github.com/bill051403/ai-referral-navigator.git
+cd ai-referral-navigator
 pnpm install
 ```
 
